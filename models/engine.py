@@ -809,7 +809,7 @@ def build_parser():
     parser.add_argument(
         "--random_seed",
         type=int,
-        default=2024,
+        default=2025,
         help=(
             "Global seed for model initialization, sampling, data-loader "
             "workers and stochastic augmentation. Use a different explicit "
