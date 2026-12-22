@@ -1,0 +1,448 @@
+class_index	mid	display_name	shared_with_eval
+0	/m/07q2z82	Accelerating, revving, vroom	1
+1	/m/0gvgw0	Air brake	1
+2	/m/025wky1	Air conditioning	1
+3	/m/05x_td	Air horn, truck horn	1
+4	/m/0k5j	Aircraft	1
+5	/m/014yck	Aircraft engine	1
+6	/m/07pp_mv	Alarm	1
+7	/m/046dlr	Alarm clock	1
+8	/t/dd00144	Alert	0
+9	/m/012n7d	Ambulance (siren)	1
+10	/m/0jbk	Animal	1
+11	/m/028ght	Applause	1
+12	/m/0dl83	Arrow	1
+13	/m/0_1c	Artillery fire	1
+14	/t/dd00142	Audio logo	1
+15	/m/0261r1	Babbling	1
+16	/t/dd00002	Baby cry, infant cry	1
+17	/t/dd00001	Baby laughter	1
+18	/m/093_4n	Background noise	1
+19	/m/07pws3f	Bang	1
+20	/m/05tny_	Bark	1
+21	/m/018w8	Basketball bounce	1
+22	/m/01j2bj	Bathroom sounds	0
+23	/m/03dnzn	Bathtub (filling or washing)	1
+24	/m/04gy_2	Battle cry	1
+25	/m/01h3n	Bee, wasp, etc.	1
+26	/m/02fs_r	Beep, bleep	1
+27	/m/0395lw	Bell	1
+28	/m/07q4ntr	Bellow	1
+29	/m/07sq110	Belly laugh	1
+30	/m/0gy1t2s	Bicycle bell	1
+31	/m/0199g	Bicycle, tricycle	1
+32	/m/015p6	Bird	1
+33	/m/05_wcq	Bird flight, flapping wings	1
+34	/m/020bb7	Bird vocalization, bird call, bird song	1
+35	/m/07pdhp0	Biting	1
+36	/m/07q0h5t	Bleat	1
+37	/m/02pjr4	Blender, food processor	1
+38	/m/019jd	Boat, Water vehicle	1
+39	/m/0dv3j	Boiling	1
+40	/t/dd00121	Boing	1
+41	/m/04v5dt	Booing	0
+42	/m/07qqyl4	Boom	1
+43	/m/07pqn27	Bouncing	1
+44	/m/07rc7d9	Bow-wow	1
+45	/m/07pc8lb	Breaking	1
+46	/m/0lyf6	Breathing	1
+47	/t/dd00138	Brief tone	1
+48	/m/03q5_w	Burping, eructation	1
+49	/m/07qsvvw	Burst, pop	1
+50	/m/01bjv	Bus	1
+51	/m/01z47d	Busy signal	1
+52	/m/07pjwq1	Buzz	1
+53	/m/030rvx	Buzzer	1
+54	/m/07szfh9	Cacophony	1
+55	/m/0dv5r	Camera	1
+56	/m/01z5f	Canidae, wild dogs, wolves	1
+57	/m/073cg4	Cap gun	1
+58	/m/0k4j	Car	1
+59	/m/02mfyn	Car alarm	1
+60	/t/dd00134	Car passing by	1
+61	/m/08dckq	Carbon monoxide detector, CO detector	0
+62	/m/018p4k	Cart	1
+63	/m/024dl	Cash register	1
+64	/m/01yrx	Cat	1
+65	/m/07r81j2	Caterwaul	1
+66	/m/01xq0k1	Cattle, bovinae	1
+67	/m/07r5c2p	Caw	1
+68	/m/01sb50	Cellphone buzz, vibrating alert	1
+69	/m/0269r2s	Chain	0
+70	/m/01j4z9	Chainsaw	1
+71	/m/0150b9	Change ringing (campanology)	1
+72	/t/dd00123	Channel, environment and background	0
+73	/m/02bk07	Chant	1
+74	/m/053hz1	Cheering	1
+75	/m/03cczk	Chewing, mastication	1
+76	/m/09b5t	Chicken, rooster	1
+77	/t/dd00005	Child singing	1
+78	/m/0ytgt	Child speech, kid speaking	1
+79	/t/dd00013	Children playing	1
+80	/t/dd00135	Children shouting	1
+81	/m/0f8s22	Chime	1
+82	/m/02021	Chipmunk	1
+83	/m/0hdsk	Chirp tone	1
+84	/m/07pggtn	Chirp, tweet	1
+85	/m/0l14jd	Choir	1
+86	/m/07pczhz	Chop	1
+87	/m/07pn_8q	Chopping (food)	1
+88	/m/07m2kt	Chorus effect	1
+89	/m/07rgt08	Chuckle, chortle	1
+90	/m/03w41f	Church bell	1
+91	/m/0dgbq	Civil defense siren	1
+92	/m/07rv4dm	Clang	1
+93	/m/0l15bq	Clapping	1
+94	/m/07qmpdm	Clatter	1
+95	/m/07rwm0c	Clickety-clack	1
+96	/m/07qc9xj	Clicking	1
+97	/m/07rv9rh	Clip-clop	1
+98	/m/01x3z	Clock	1
+99	/m/07st89h	Cluck	1
+100	/t/dd00108	Clunk	0
+101	/m/0242l	Coin (dropping)	1
+102	/m/01m2v	Computer keyboard	1
+103	/m/01h8n0	Conversation	1
+104	/m/07r_25d	Coo	1
+105	/m/01b_21	Cough	1
+106	/m/0239kh	Cowbell	1
+107	/m/07qs1cx	Crack	1
+108	/m/07pzfmf	Crackle	1
+109	/m/07qh7jl	Creak	1
+110	/m/09xqv	Cricket	1
+111	/m/07st88b	Croak	1
+112	/m/0hgq8df	Crockery breaking and smashing	1
+113	/m/04s8yn	Crow	1
+114	/m/03qtwd	Crowd	1
+115	/m/07qn5dc	Crowing, cock-a-doodle-doo	1
+116	/t/dd00112	Crumpling, crinkling	1
+117	/m/07s12q4	Crunch	1
+118	/m/07plct2	Crushing	1
+119	/m/0463cq4	Crying, sobbing	1
+120	/m/0642b4	Cupboard open or close	1
+121	/m/023pjk	Cutlery, silverware	1
+122	/t/dd00110	Deformable shell	0
+123	/m/08j51y	Dental drill, dentist's drill	1
+124	/m/015jpf	Dial tone	1
+125	/m/0160x5	Digestive	0
+126	/m/07phxs1	Ding	1
+127	/m/07r67yg	Ding-dong	1
+128	/m/04brg2	Dishes, pots, and pans	1
+129	/m/0g12c5	Distortion	1
+130	/m/0bt9lr	Dog	1
+131	/m/068hy	Domestic animals, pets	1
+132	/t/dd00147	Dong, bong	0
+133	/m/0ffhf	Donkey, ass	0
+134	/m/02dgv	Door	1
+135	/m/03wwcy	Doorbell	1
+136	/m/0fqfqc	Drawer open or close	1
+137	/m/01d380	Drill	1
+138	/m/07r5v4s	Drip	1
+139	/m/04179zz	Duck call (hunting tool)	0
+140	/m/09ddx	Ducks, geese, waterfowl	1
+141	/m/01jnbd	Echo	1
+142	/m/02rr_	Effects unit	1
+143	/m/0c1tlg	Electric rotor drone, quadcopter	1
+144	/m/02g901	Electric shaver, electric razor	1
+145	/m/04fgwm	Electric toothbrush	1
+146	/m/0b_fwt	Electronic tuner	1
+147	/m/03j1ly	Emergency vehicle	1
+148	/m/02mk9	Engine	1
+149	/m/01h82_	Engine knocking	1
+150	/t/dd00130	Engine starting	1
+151	/m/06_y0by	Environmental noise	1
+152	/m/098_xr	Error signal	0
+153	/m/07pxg6y	Eruption	1
+154	/m/014zdl	Explosion	1
+155	/m/02_nn	Fart	1
+156	/t/dd00004	Female singing	1
+157	/m/02zsn	Female speech, woman speaking	1
+158	/m/02p01q	Filing (rasp)	1
+159	/m/07p7b8y	Fill (with liquid)	1
+160	/m/025_jnm	Finger snapping	1
+161	/m/02_41	Fire	1
+162	/m/0c3f7m	Fire alarm	1
+163	/m/012ndj	Fire engine, fire truck (siren)	1
+164	/g/122z_qxw	Firecracker	1
+165	/m/0g6b5	Fireworks	1
+166	/m/0cmf2	Fixed-wing aircraft, airplane	1
+167	/t/dd00118	Fizz	0
+168	/m/07pyf11	Flap	1
+169	/m/0h2mp	Fly, housefly	1
+170	/m/04fq5q	Foghorn	1
+171	/m/025rv6n	Fowl	1
+172	/m/09ld4	Frog	1
+173	/m/0dxrf	Frying (food)	1
+174	/m/02z32qm	Fusillade	1
+175	/m/0939n_	Gargling	1
+176	/m/07s0dtb	Gasp	1
+177	/m/0l7xg	Gears	1
+178	/t/dd00099	Generic impact sounds	1
+179	/m/07r660_	Giggle	1
+180	/m/039jq	Glass	1
+181	/m/07q7njn	Glass chink, clink	1
+182	/m/07rn7sz	Glass shatter	1
+183	/m/03fwl	Goat	1
+184	/m/07svc2k	Gobble	1
+185	/m/07pt6mm	Grind	0
+186	/m/07s2xch	Groan	1
+187	/m/0ghcn6	Growling	1
+188	/m/07r4k75	Grunt	1
+189	/m/01dwxx	Gull, seagull	0
+190	/m/032s66	Gunshot, gunfire	1
+191	/m/07swgks	Gurgling, bubbling	1
+192	/t/dd00088	Gush	1
+193	/m/03wvsk	Hair dryer	1
+194	/m/03l9g	Hammer	1
+195	/m/0k65p	Hands	1
+196	/m/01jg02	Heart sounds, heartbeat	1
+197	/t/dd00067	Heavy engine (low frequency)	1
+198	/m/09ct_	Helicopter	1
+199	/m/02p3nc	Hiccup	1
+200	/m/07rjwbb	Hiss	1
+201	/m/07qwf61	Honk	1
+202	/m/07r_80w	Hoot	1
+203	/m/03k3r	Horse	1
+204	/m/07qf0zm	Howl	1
+205	/m/07q8f3b	Howl (wind)	1
+206	/m/07qfr4h	Hubbub, speech noise, speech babble	1
+207	/m/07rcgpl	Hum	1
+208	/t/dd00012	Human group actions	0
+209	/m/0bpl036	Human locomotion	0
+210	/m/0dgw9r	Human sounds	1
+211	/m/09l8g	Human voice	1
+212	/m/02fxyj	Humming	1
+213	/m/03cl9h	Ice cream truck, ice cream van	1
+214	/m/07pb8fc	Idling	1
+215	/m/03vt0	Insect	1
+216	/t/dd00126	Inside, large room or hall	1
+217	/t/dd00127	Inside, public space	1
+218	/t/dd00125	Inside, small room	1
+219	/m/03p19w	Jackhammer	1
+220	/m/04229	Jet engine	1
+221	/m/027m70_	Jingle bell	1
+222	/m/07qfgpx	Jingle, tinkle	1
+223	/g/11b630rrvh	Kettle whistle	0
+224	/m/056r_1	Keypress tone	0
+225	/m/03v3yw	Keys jangling	1
+226	/m/0d4wf	Kitchen and dining room sounds	1
+227	/m/04ctx	Knife	0
+228	/m/07r4wb8	Knock	1
+229	/m/01j3sz	Laughter	1
+230	/m/01yg9g	Lawn mower	1
+231	/t/dd00065	Light engine (high frequency)	1
+232	/m/04k94	Liquid	1
+233	/m/0ch8v	Livestock, farm animals, working animals	1
+234	/m/02ll1_	Lock	0
+235	/m/04zjc	Machine gun	1
+236	/m/06xkwv	Mains hum	1
+237	/t/dd00003	Male singing	1
+238	/m/05zppz	Male speech, man speaking	1
+239	/m/01c194	Mantra	1
+240	/m/06cyt0	Mechanical bell	0
+241	/m/02x984l	Mechanical fan	1
+242	/t/dd00077	Mechanisms	1
+243	/t/dd00066	Medium engine (mid frequency)	1
+244	/m/07qrkrw	Meow	1
+245	/m/0hg7b	Microphone	0
+246	/m/0fx9l	Microwave oven	1
+247	/m/07rpkh9	Moo	1
+248	/m/09f96	Mosquito	1
+249	/m/012f08	Motor vehicle (road)	1
+250	/m/02rlv9	Motorboat, speedboat	1
+251	/m/04_sv	Motorcycle	1
+252	/m/04rmv	Mouse	1
+253	/m/04rlf	Music	1
+254	/m/02qldy	Narration, monologue	1
+255	/m/07q5rw0	Neigh, whinny	1
+256	/m/096m7z	Noise	1
+257	/t/dd00061	Non-motorized land vehicle	1
+258	/m/05kq4	Ocean	1
+259	/t/dd00018	Oink	1
+260	/t/dd00122	Other sourceless	0
+261	/t/dd00128	Outside, urban or manmade	1
+262	/m/09d5_	Owl	1
+263	/m/05mxj0q	Packing tape, duct tape	1
+264	/m/07pyy8b	Pant	1
+265	/t/dd00141	Pant (dog)	1
+266	/m/0641k	Paper rustling	1
+267	/m/07r4gkf	Patter	1
+268	/m/068zj	Pig	1
+269	/m/0h0rv	Pigeon, dove	1
+270	/m/07qwdck	Ping	1
+271	/m/07qyrcz	Plop	1
+272	/m/04qvtq	Police car (siren)	1
+273	/m/07prgkl	Pour	1
+274	/m/0md09	Power saw, circular saw, table saw	1
+275	/m/0_ksk	Power tool	1
+276	/m/04gxbd	Power windows, electric windows	1
+277	/m/01m4t	Printer	1
+278	/m/02l6bg	Propeller, airscrew	1
+279	/m/07q34h3	Puff	0
+280	/m/05zc1	Pulleys	1
+281	/m/07pt_g0	Pulse	1
+282	/m/07ptzwd	Pump (liquid)	1
+283	/m/02yds9	Purr	1
+284	/m/07qdb04	Quack	1
+285	/m/0ltv	Race car, auto racing	1
+286	/m/06bz3	Radio	1
+287	/m/06d_3	Rail transport	1
+288	/m/01g50p	Railroad car, train wagon	1
+289	/m/06mb1	Rain	1
+290	/t/dd00038	Rain on surface	1
+291	/m/07r10fb	Raindrop	1
+292	/m/06bxc	Rapping	1
+293	/m/02bm9n	Ratchet, pawl	1
+294	/m/07qn4z3	Rattle	1
+295	/m/040b_t	Refrigerator	0
+296	/m/09hlz4	Respiratory sounds	1
+297	/m/01b9nn	Reverberation	1
+298	/m/02rhddq	Reversing beeps	1
+299	/m/0bcdqg	Ringing tone, ringback tone	1
+300	/m/01hnzm	Ringtone	1
+301	/m/04cvmfc	Roar	1
+302	/m/0cdnk	Roaring cats (lions, tigers)	1
+303	/m/06hps	Rodents, rats, mice	1
+304	/m/07s8j8t	Roll	1
+305	/m/056ks2	Rowboat, canoe, kayak	1
+306	/m/07pdjhy	Rub	1
+307	/m/07phhsh	Rumble	1
+308	/m/06h7j	Run	1
+309	/m/07qwyj0	Rustle	1
+310	/m/0hsrw	Sailboat, sailing ship	1
+311	/m/023vsd	Sanding	1
+312	/m/01b82r	Sawing	1
+313	/m/01lsmm	Scissors	1
+314	/m/07qv4k0	Scrape	1
+315	/m/07qb_dv	Scratch	1
+316	/m/03qc9zr	Screaming	1
+317	/m/07q8k13	Screech	0
+318	/m/0llzx	Sewing machine	1
+319	/m/07bgp	Sheep	1
+320	/m/06q74	Ship	1
+321	/m/07p6fty	Shout	1
+322	/m/02f9f_	Shower	1
+323	/m/07qv_x_	Shuffle	1
+324	/m/05rj2	Shuffling cards	1
+325	/m/07plz5l	Sigh	1
+326	/m/01v_m0	Sine wave	1
+327	/m/015lz1	Singing	1
+328	/m/07bjf	Single-lens reflex camera	1
+329	/m/0130jx	Sink (filling or washing)	1
+330	/m/03kmc9	Siren	1
+331	/m/07p9k1k	Sizzle	1
+332	/m/06_fw	Skateboard	1
+333	/m/07rjzl8	Slam	1
+334	/m/07ryjzk	Slap, smack	1
+335	/m/02y_763	Sliding door	1
+336	/m/07p6mqd	Slosh	1
+337	/m/07pqmly	Slurp, drinking straw	0
+338	/m/07pjjrj	Smash, crash	1
+339	/m/01y3hg	Smoke detector, smoke alarm	1
+340	/m/078jl	Snake	1
+341	/m/07pc8l3	Snap	0
+342	/m/01hsr_	Sneeze	1
+343	/m/07s04w4	Snicker	1
+344	/m/07ppn3j	Sniff	1
+345	/m/01d3sd	Snoring	1
+346	/m/07q0yl5	Snort	1
+347	/t/dd00139	Snort (horse)	1
+348	/m/0790c	Sonar	1
+349	/m/0193bn	Sonic boom	0
+350	/m/0c1dj	Sound effect	1
+351	/t/dd00091	Sound equipment	1
+352	/m/07bm98	Sound reproduction	0
+353	/m/09x0r	Speech	1
+354	/m/0brhx	Speech synthesizer	1
+355	/m/07rrlb6	Splash, splatter	1
+356	/m/07pl1bw	Splinter	1
+357	/m/07qlf79	Spray	1
+358	/m/07sx8x_	Squawk	1
+359	/m/07q6cd_	Squeak	1
+360	/m/07s02z0	Squeal	1
+361	/m/07qlwh6	Squish	1
+362	/m/01lynh	Stairs	1
+363	/m/07rgkc5	Static	1
+364	/m/06wzb	Steam	1
+365	/m/06hck5	Steam whistle	1
+366	/m/07ptfmf	Stir	1
+367	/m/01g90h	Stomach rumble	1
+368	/m/07sk0jz	Stomp, stamp	1
+369	/m/0j6m2	Stream, river	1
+370	/m/0195fx	Subway, metro, underground	1
+371	/t/dd00109	Surface contact	1
+372	/m/07s13rg	Sweeping	0
+373	/t/dd00006	Synthetic singing	1
+374	/m/07qcpgn	Tap	1
+375	/m/0fw86	Tap dance	1
+376	/m/09d1b1	Tape hiss	0
+377	/m/07qcx4z	Tearing	1
+378	/m/07cx4	Telephone	1
+379	/m/07pp8cl	Telephone bell ringing	1
+380	/m/02c8p	Telephone dialing, DTMF	1
+381	/m/07c52	Television	1
+382	/m/0dl9sf8	Throat clearing	1
+383	/m/07qnq_y	Thump, thud	1
+384	/m/0ngt1	Thunder	1
+385	/m/0jb2l	Thunderstorm	1
+386	/m/07rrh0c	Thunk	1
+387	/m/07qjznt	Tick	1
+388	/m/07qjznl	Tick-tock	1
+389	/m/0h9mv	Tire squeal, skidding	1
+390	/m/01jt3m	Toilet flush	1
+391	/m/07k1x	Tools	1
+392	/m/012xff	Toothbrush	1
+393	/m/0btp2	Traffic noise, roadway noise	1
+394	/m/07jdr	Train	1
+395	/m/0284vy3	Train horn	1
+396	/t/dd00048	Train wheels squealing	1
+397	/m/04zmvq	Train whistle	1
+398	/m/07pqc89	Trickle, dribble	1
+399	/m/07r04	Truck	1
+400	/m/07n_g	Tuning fork	1
+401	/m/01rd7k	Turkey	1
+402	/m/0c2wf	Typewriter	1
+403	/m/0316dw	Typing	1
+404	/t/dd00143	Unknown sound	1
+405	/m/0d31p	Vacuum cleaner	1
+406	/m/07yv9	Vehicle	1
+407	/m/0912c9	Vehicle horn, car horn, honking, toot	1
+408	/m/0zmy2j9	Velcro, hook and loop fastener	1
+409	/m/0bzvm2	Video game sound	1
+410	/m/07qw_06	Wail, moan	1
+411	/m/07pbtc8	Walk, footsteps	1
+412	/m/0174k2	Washing machine	1
+413	/m/0838f	Water	1
+414	/m/02jz0l	Water tap, faucet	1
+415	/m/0j2kx	Waterfall	1
+416	/m/034srq	Waves, surf	1
+417	/m/07rdhzs	Whack, thwack	1
+418	/m/032n05	Whale vocalization	1
+419	/m/07mzm6	Wheeze	1
+420	/m/07qz6j3	Whimper	1
+421	/t/dd00136	Whimper (dog)	1
+422	/m/07rbp7_	Whip	1
+423	/m/07s34ls	Whir	1
+424	/m/02rtxlg	Whispering	1
+425	/m/0l156k	Whistle	1
+426	/m/01w250	Whistling	1
+427	/m/0chx_	White noise, pink noise	1
+428	/m/07rwj3x	Whoop	1
+429	/m/07rqsjt	Whoosh, swoosh, swish	1
+430	/m/01280g	Wild animals	1
+431	/m/0fjy1	Wildfire	0
+432	/m/03m9d0z	Wind	1
+433	/m/026fgl	Wind chime	1
+434	/t/dd00092	Wind noise (microphone)	1
+435	/m/02417f	Windscreen wiper, windshield wiper	0
+436	/m/07pk7mg	Wobble	0
+437	/m/079vc8	Wolf-whistling	0
+438	/m/083vt	Wood	1
+439	/m/081rb	Writing	1
+440	/m/01hhp3	Yak	0
+441	/m/01j423	Yawn	1
+442	/m/07sr1lc	Yell	1
+443	/m/07r_k2n	Yip	1
+444	/m/01swy6	Yodeling	1
+445	/m/07p78v5	Zing	0
+446	/m/01s0vc	Zipper (clothing)	1

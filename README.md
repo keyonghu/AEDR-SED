@@ -1,105 +1,123 @@
 # AEDR-SED
 
-Research implementation of **AEDR-SED: Acoustic Edge-Driven Reset with
-Reliability-Aware Supervision for Sound Event Detection**.
+Implementation of **AEDR-SED: Acoustic Edge-Driven Reset with Reliability-Aware
+Supervision for Sound Event Detection**.
 
-The model combines a BEATs encoder, residual AEDR, OSFND and a directional
-boundary loss.
-
-## Structure
-
-```text
-AEDR-SED/
-├── checkpoints/       # Downloaded pretrained and newly trained weights
-├── data/              # Locally prepared AudioSet Strong or DESED data
-├── logs/              # Runtime logs
-├── models/            # BEATs, AEDR, losses and shared training engine
-├── config.py          # Dataset selection, paths and public checkpoint URLs
-├── data_utils.py      # Local WAV datasets, preprocessing and sampling
-├── evaluation.py      # Dataset evaluation and event metrics
-├── inference.py       # Inference on an individual audio recording
-├── train.py           # Training entry point
-├── utils.py           # Label encoding and prediction decoding
-├── requirements.txt
-├── README.md
-├── ACKNOWLEDGEMENTS.md
-└── LICENSE
-```
+AEDR-SED combines acoustic edge-driven temporal refinement, online
+reliability-aware supervision, and a directional boundary loss. BEATs provides
+the pre-trained acoustic encoder.
 
 ## Setup
 
-Use Python 3.11 and install compatible PyTorch, torchvision and torchaudio
-builds for your platform, then run:
+Use Python 3.11 and install compatible PyTorch, torchvision, and torchaudio
+builds for your platform. Then install the project dependencies:
 
 ```bash
 python -m pip install --upgrade "numpy<2" "setuptools<81" wheel "Cython>=3,<4"
-python -m pip install --no-build-isolation --no-deps "sed_scores_eval==0.0.3"
+python -m pip install --no-build-isolation --no-deps "sed_scores_eval==0.0.4"
 python -m pip install -r requirements.txt
 python -m pip check
 ```
 
-The pinned `sed_scores_eval` source release imports NumPy and Cython during
-its build without declaring them as isolated-build dependencies. Install these
-tools first and build that package without isolation; the final requirements
-command then installs its runtime dependencies. This preserves the evaluation
-package version used by this project. Windows source builds also require
-Microsoft C++ Build Tools with an MSVC compiler and Windows SDK. Linux builds
-require an available C/C++ compiler toolchain. On Windows, replace
-`python` with `.\.venv\Scripts\python.exe` when using the local virtual environment.
+Source builds of `sed_scores_eval` require a C/C++ compiler. On Windows,
+install Microsoft C++ Build Tools with an MSVC compiler and Windows SDK.
 
-Prepare the dataset separately and configure `DATASET`, `AUDIOSET_PATHS`
-or `DESED_ROOT` in `config.py`. Missing BEATs initialization weights are
-downloaded automatically to `checkpoints/pretrained/` when the configured
-download address is accessible. For offline use, place `BEATs_weak.pt` in
-that directory beforehand, or configure `RESOURCES_FOLDER`.
-Public checkpoint URLs are listed in `config.py`. These initialize BEATs;
-trained AEDR-SED checkpoints are produced by training, not downloaded.
+## Data access
 
-AudioSet WAV basenames must match segment IDs. Annotation columns are
-`segment_id`, `start_time_seconds`, `end_time_seconds`, and `label` (MID).
-The MID/name mapping is a headerless two-column TSV. Use separate training,
-development and evaluation annotations. DESED uses its standard synthetic
-soundscape layout and `filename`, `onset`, `offset`, `event_label` columns.
-The AudioSet loader also accepts the official headerless four-column TSVs.
+Download and prepare the datasets from their original providers:
 
-Online preprocessing converts audio to mono, resamples it to 16 kHz, and
-pads/truncates it to 10 seconds. The BEATs front end computes 128-bin Kaldi
-filter-bank features with a 25-ms window and 10-ms hop. Strong labels are
-encoded on a 25-Hz grid. No offline spectrogram cache is required.
+- [AudioSet Strong](https://research.google.com/audioset/download_strong.html):
+  strong event annotations, the MID-to-name map, and recording access details.
+- [DESED synthetic](https://zenodo.org/records/6026841): download and extract
+  `dcase_synth.zip` for the synthetic soundscapes used by this implementation.
 
-## Train and evaluate
+Set `DATASET`, `AUDIOSET_PATHS`, or `DESED_ROOT` in `config.py` to the local
+dataset locations. Configure the training, development, and evaluation
+annotations separately. AudioSet WAV basenames correspond to the segment IDs
+in the strong annotations.
 
-After configuring the data, train on the selected dataset:
+## Released AudioSet Strong metadata
+
+The `metadata/` directory contains the recording inventory and fixed class map:
+
+- [`audioset_inventory.tsv`](metadata/audioset_inventory.tsv): one row per
+  matched recording, with `split` (`train` or `eval`), `segment_id`, and
+  `filename` columns.
+- [`audioset_class_mapping.tsv`](metadata/audioset_class_mapping.tsv):
+  `class_index`, `mid`, `display_name`, and `shared_with_eval` columns.
+
+| Split | Annotated recordings | Eligible recordings | Matched WAV files | Missing local WAV files |
+| --- | ---: | ---: | ---: | ---: |
+| Training | 103,463 | 103,463 | 79,564 | 23,899 |
+| Evaluation | 16,996 | 16,986 | 14,038 | 2,948 |
+
+Eligibility requires a label in the fixed training vocabulary and an event
+offset greater than its onset. Ten evaluation recordings contain only labels
+outside this vocabulary and are excluded before matching. Matching uses the
+WAV filenames present in the local audio directory. Missing counts identify
+eligible recordings absent from that directory. Source availability and
+download failures limited the local recording collection.
+
+AudioSet MIDs are mapped to display names and encoded in the fixed order in
+`models/class_names.py`. The zero-based `class_index` identifies each of the
+447 classifier outputs. The `shared_with_eval` flag identifies the 407 labels
+shared by the complete training and evaluation annotation vocabularies.
+Metrics are computed over mapped classes represented in the configured
+evaluation annotations.
+
+To reproduce the released subset, select the listed recordings for each split
+and pair them with their original strong event annotations.
+
+SHA-256 checksums:
+
+```text
+a1aaf8fb536f1ebe5d8a743d5d719d471518c1fafb37c43029c68547bcff642b  audioset_inventory.tsv
+ed13e25ace19c85a3da201081a058af3202028c80eda31ff0a6d34938abe3818  audioset_class_mapping.tsv
+```
+
+## Train
+
+After configuring the datasets, run:
 
 ```bash
 python train.py
 ```
 
-Or explicitly select DESED:
+The default preset trains the complete AEDR-SED model with residual AEDR,
+OSFND, and directional boundary supervision. To select DESED explicitly:
 
 ```bash
 python train.py --dataset desed
 ```
 
-Training saves checkpoints under `checkpoints/<experiment_name>/` and uses
-offline logging. Evaluate the selected checkpoint with:
+Training initialization uses `BEATs_weak.pt`. The file is downloaded on first
+use to `checkpoints/pretrained/` from the address in `config.py`. For offline
+use, place the file in that directory before training.
+
+## Evaluate and infer
+
+Evaluate a trained AEDR-SED checkpoint:
 
 ```bash
 python evaluation.py --checkpoint /path/to/selected.ckpt
 ```
 
-Use the same dataset selection and model settings as training. For audio-file
-inference with a residual AEDR checkpoint:
+Evaluation uses `sed_scores_eval` 0.0.4, seven-frame median filtering,
+`dtc_threshold=0.7`, `gtc_threshold=0.7`, `alpha_ct=0`, `alpha_st=1`, and
+`max_efpr=100` per hour. Macro-averaged PSDS1 is the mean of the class-wise
+scores returned by the same evaluation call.
+
+Run detection on one audio recording:
 
 ```bash
 python inference.py --audio_file /path/to/audio.wav \
   --checkpoint /path/to/selected.ckpt
 ```
 
-Residual AEDR is enabled by default for inference. Supply a trained checkpoint.
-For DESED, add `--dataset desed` to evaluation and inference. Use the same
-AEDR settings as training when they differ from the defaults.
+For DESED checkpoints, add `--dataset desed` to evaluation and inference.
+Use the model settings associated with the selected checkpoint.
 
-The repository contains training, evaluation and single-recording inference.
-Datasets, weights, logs and metric results are obtained or produced separately.
-Source attribution and license notices are in `ACKNOWLEDGEMENTS.md` and `LICENSE`.
+## Source attribution
+
+Component sources are listed in `ACKNOWLEDGEMENTS.md`. Copyright and license
+notices are retained in `LICENSE` and the corresponding source files.
