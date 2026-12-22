@@ -233,7 +233,7 @@ def build_parser():
     parser.add_argument("--prefetch_factor", type=int, default=4)
     parser.add_argument("--num_devices", type=int, default=1)
     parser.add_argument("--precision", default="16-mixed")
-    parser.add_argument("--random_seed", type=int, default=2024)
+    parser.add_argument("--random_seed", type=int, default=2025)
     parser.add_argument("--deterministic", action="store_true")
     parser.add_argument("--evaluate", action="store_true")
     parser.add_argument(
